@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#E3F2FD">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gimnasio"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#0D47A1"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Panel de Estadísticas (se actualiza igual que en Main) -->
+    <TextView
+        android:id="@+id/tvPesoGimnasio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Peso: 80 kg"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvCaloriasGimnasio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Calorías: 500 kcal"
+        android:textSize="20sp"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvEnergiaGimnasio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Energía: 100"
+        android:textSize="20sp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Mensaje de error -->
+    <TextView
+        android:id="@+id/tvMensajeGimnasio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#D32F2F"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"
+        android:visibility="gone" />
+
+    <!-- Botón de acción principal -->
+    <Button
+        android:id="@+id/btnHacerEjercicio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hacer Ejercicio"
+        android:textSize="18sp"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Botón para volver -->
+    <Button
+        android:id="@+id/btnVolver"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Volver a Casa"
+        android:textSize="18sp"
+        android:backgroundTint="#9E9E9E"/>
+
+</LinearLayout>

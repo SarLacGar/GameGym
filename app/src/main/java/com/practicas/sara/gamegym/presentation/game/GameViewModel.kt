@@ -71,4 +71,9 @@ class GameViewModel(
     private fun mostrarError(mensaje: String?) {
         _uiState.value = _uiState.value?.copy(mensajeError = mensaje)
     }
+
+    // Añade esta función pública
+    fun recargarEstado() {
+        refrescarEstado()
+    }
 }
