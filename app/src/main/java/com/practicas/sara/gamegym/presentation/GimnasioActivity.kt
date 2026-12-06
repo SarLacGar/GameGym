@@ -52,7 +52,7 @@ class GimnasioActivity : AppCompatActivity() {
 
             // Mostrar mensajes
             if (state.gameState.gameOver) {
-                binding.tvMensajeGimnasio.text = "¡GAME OVER! Has engordado demasiado."
+                binding.tvMensajeGimnasio.text = "¡GAME OVER! Has pasado de 100k."
                 binding.tvMensajeGimnasio.visibility = View.VISIBLE
                 binding.btnHacerEjercicio.isEnabled = false
             } else if (state.mensajeError != null) {

@@ -64,12 +64,14 @@ class MainActivity : AppCompatActivity() {
             // 3. UX: Mostrar mensaje de error (feedback) o Game Over
             if (state.gameState.gameOver) {
                 binding.tvMensaje.text = "¡GAME OVER! Has superado los 100 kilos"
+                binding.tvMensaje.visibility = View.VISIBLE
                 binding.btnComer.isEnabled = false
                 binding.btnSiguienteDia.isEnabled = false
                 binding.btnIrAlGimnasio.isEnabled = false
             } else if (state.mensajeError != null) {
                 binding.tvMensaje.text = state.mensajeError
                 binding.tvMensaje.visibility = View.VISIBLE
+
             } else {
                 binding.tvMensaje.visibility = View.GONE
             }
